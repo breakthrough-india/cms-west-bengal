@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "new-item",
+  "state": "west-bengal",
+  "collection": "news",
+  "title": "New draft",
+  "description": "",
+  "draft": true,
+  "date": "2000-01-01T00:00:00Z",
+  "lastmod": "2000-01-01T00:00:00Z",
+  "languages": [
+    "en"
+  ],
+  "assets": []
+}
+

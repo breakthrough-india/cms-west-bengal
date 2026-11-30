@@ -1,0 +1,31 @@
+name: Notify shared publication service
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/**']
+
+permissions: {}
+
+concurrency:
+  group: state-content-notification
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: vars.CMS_NOTIFICATIONS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Send repository-bound publication notification
+        run: node scripts/notify-main.mjs
+        env:
+          CMS_NOTIFY_URL: ${{ vars.CMS_NOTIFY_URL }}

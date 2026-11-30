@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "slug": "west-bengal",
+  "name": "West Bengal",
+  "repository": "breakthrough-india/cms-west-bengal",
+  "mainRepository": "breakthrough-india/cms",
+  "visibility": "public",
+  "enabled": false,
+  "editingFallback": "github-own-repository",
+  "notifications": {
+    "enabled": false,
+    "transport": "github-oidc",
+    "audience": "bss-state-content-publish",
+    "receiver": null
+  }
+}
