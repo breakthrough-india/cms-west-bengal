@@ -5,14 +5,17 @@
   "collection": "articles",
   "title": "First WB Article",
   "description": "Just a test article",
-  "draft": true,
+  "draft": false,
   "date": "2026-12-01T18:44:22Z",
-  "lastmod": "2026-12-07T17:45:15Z",
+  "lastmod": "2026-12-07T18:20:46Z",
   "languages": [
     "en"
   ],
   "assets": []
 }
+
+
+Heading1
 
 
 I am just seeing if this works
