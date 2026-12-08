@@ -5,9 +5,9 @@
   "collection": "articles",
   "title": "West Bengal pilot access test",
   "description": "Temporary test content for the West Bengal pilot",
-  "draft": true,
+  "draft": false,
   "date": "2026-11-30T19:13:51Z",
-  "lastmod": "2026-12-08T15:47:00Z",
+  "lastmod": "2026-12-08T16:01:27Z",
   "languages": [
     "en"
   ],
