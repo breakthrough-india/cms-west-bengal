@@ -4,10 +4,10 @@
   "state": "west-bengal",
   "collection": "articles",
   "title": "West Bengal pilot access test",
-  "description": "Temporary test content for the West Bengal pilot.",
+  "description": "Temporary test content for the West Bengal pilot",
   "draft": false,
   "date": "2026-11-30T19:13:51Z",
-  "lastmod": "2026-12-08T12:07:46Z",
+  "lastmod": "2026-12-08T12:48:49Z",
   "languages": [
     "en"
   ],
@@ -22,10 +22,10 @@
 
 Test paragraph
 
-
-
 **bold text**
 
-
-
 Temporary **test content** for the West Bengal pilot.
+
+
+
+adding one more line
