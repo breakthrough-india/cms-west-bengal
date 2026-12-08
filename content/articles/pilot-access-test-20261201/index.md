@@ -5,13 +5,27 @@
   "collection": "articles",
   "title": "West Bengal pilot access test",
   "description": "Temporary test content for the West Bengal pilot.",
-  "draft": true,
+  "draft": false,
   "date": "2026-11-30T19:13:51Z",
-  "lastmod": "2026-11-30T19:27:41Z",
+  "lastmod": "2026-12-08T12:07:46Z",
   "languages": [
     "en"
   ],
   "assets": []
 }
 
-Temporary test content for the West Bengal pilot.
+# heading1
+
+## heading2
+
+### heading2
+
+Test paragraph
+
+
+
+**bold text**
+
+
+
+Temporary **test content** for the West Bengal pilot.
